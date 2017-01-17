@@ -5,3 +5,9 @@
 ### Detalles:
 
 * Instalacion
+
+$ cd /tu_carpeta
+$ git clone https://github.com/kradarc/supermercado.git
+$ cd supermercado
+$ composer install
+$ php yii migrate
